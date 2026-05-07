@@ -33,7 +33,7 @@
 
 1. **Clone the repository**:
    ```bash
-   git clone [https://github.com/your-username/NhamIDM-Pro.git](https://github.com/your-username/NhamIDM-Pro.git)
+   git clone [https://github.com/juverofan/NhamIDM-Pro.git](https://github.com/juverofan/NhamIDM-Pro.git)
    cd NhamIDM-Pro
    ```
 
